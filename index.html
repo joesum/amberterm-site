@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AmberTerm — Native Mosh &amp; SSH Terminal</title>
+  <style>
+    :root {
+      --bg: #11100E;
+      --surface: #1B1916;
+      --border: rgba(255, 214, 153, 0.14);
+      --text: #F2E8D5;
+      --muted: #A99F8E;
+      --amber: #F5B041;
+      --cyan: #0BDEF1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #0BDEF1, #079CB0);
+      display: grid;
+      place-items: center;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 800;
+      font-size: 22px;
+      color: #0D1117;
+      box-shadow: 0 8px 24px rgba(11, 222, 241, 0.25);
+    }
+    h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; }
+    .subtitle { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
+    nav {
+      display: flex;
+      gap: 16px;
+      margin: 24px 0 36px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--amber);
+      text-decoration: none;
+      padding: 8px 14px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      font-size: 14px;
+      font-weight: 600;
+    }
+    nav a:hover { border-color: var(--amber); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      color: var(--amber);
+    }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    li { margin-bottom: 8px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.92em;
+    }
+    a.mail { color: var(--cyan); text-decoration: none; }
+    footer {
+      margin-top: 40px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">&gt;_</div>
+      <div>
+        <h1>AmberTerm</h1>
+        <p class="subtitle">Native Mosh &amp; SSH Terminal for iPhone, iPad &amp; Foldable Displays</p>
+      </div>
+    </header>
+
+    <nav>
+      <a href="#support">Support / 技术支持</a>
+      <a href="privacy.html">Privacy Policy / 隐私政策</a>
+    </nav>
+
+    <section class="card">
+      <h2>About AmberTerm</h2>
+      <p>
+        AmberTerm is a fast, native Mosh (Mobile Shell) and SSH terminal crafted from real-world daily
+        <strong>terminal AI-agent workflows</strong>. Engineered for iPhone, foldable displays, and iPad,
+        it combines instant touch-down <code>TAB</code> / <code>S-Tab</code> / <code>ESC</code> keys,
+        tap-to-click TUI interaction, smart background auto-unfreeze over mobile &amp; VPN networks,
+        native UDP Mosh roaming, Ed25519 key management, and warm eye-care themes (Warm Amber &amp; Gruvbox Warm).
+      </p>
+      <p>
+        AmberTerm 是一款源自真实移动端 <strong>AI 终端对话工作流</strong>、专为手机、折叠屏与 iPad 打磨的原生 Mosh &amp; SSH 终端。支持一键 <code>TAB</code> / <code>S-Tab</code> 采纳 AI 建议、TUI 触屏直点、息屏防冻自动重连、原生 UDP Mosh 漫游、Ed25519 密钥管理以及 Warm Amber / Gruvbox Warm 护眼主题。
+      </p>
+    </section>
+
+    <section class="card" id="support">
+      <h2>Support &amp; FAQ / 技术支持与常见问题</h2>
+      <ul>
+        <li><strong>Quick Local Shell (<code>amber&gt;</code>)</strong>: Open the built-in local command line directly to run <code>mosh</code>, <code>ssh</code>, <code>ping</code>, <code>tcping</code>, <code>hosts</code>, <code>keys</code>, and <code>help</code>.</li>
+        <li><strong>Mosh Server Setup</strong>: Ensure <code>mosh-server</code> is installed on your remote Linux/macOS host and UDP ports (default 60000–61000) are reachable over your network or VPN.</li>
+        <li><strong>SSH Key Authentication</strong>: Generate an Ed25519 key pair directly inside AmberTerm (stored securely in your device Keychain) and add the public key to your server's <code>~/.ssh/authorized_keys</code>.</li>
+        <li><strong>Contact Support / 联系开发者</strong>: If you encounter any issue or have feature requests, email <a class="mail" href="mailto:joesum@me.com">joesum@me.com</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Open Source Acknowledgments</h2>
+      <p>
+        AmberTerm uses open-source components including SwiftTerm (MIT), Citadel / SwiftNIO SSH (Apache 2.0),
+        Mosh (GPLv3), and Protobuf-C (BSD 2-Clause).
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Zhaojun Huang · AmberTerm · <a class="mail" href="privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>

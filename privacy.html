@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AmberTerm</title>
+  <style>
+    :root {
+      --bg: #11100E;
+      --surface: #1B1916;
+      --border: rgba(255, 214, 153, 0.14);
+      --text: #F2E8D5;
+      --muted: #A99F8E;
+      --amber: #F5B041;
+      --cyan: #0BDEF1;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    .back { display: inline-block; margin-bottom: 24px; color: var(--amber); font-weight: 600; font-size: 14px; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .updated { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 { margin: 0 0 12px; font-size: 18px; color: var(--amber); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    footer {
+      margin-top: 36px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; Back to AmberTerm Support</a>
+    <h1>Privacy Policy / 隐私政策</h1>
+    <p class="updated">Effective Date: December 23, 2026</p>
+
+    <section class="card">
+      <h2>English</h2>
+      <p>
+        AmberTerm is designed with a strict <strong>zero-data-collection</strong> architecture.
+        We do not operate any backend servers, user accounts, analytics, crash trackers, or advertising SDKs.
+      </p>
+      <ul>
+        <li><strong>No Data Collected</strong>: AmberTerm does not collect, transmit, sell, or share any personal information, usage analytics, terminal content, or device identifiers.</li>
+        <li><strong>Local-Only Storage</strong>: Your saved host profiles, folders, and appearance preferences are stored locally on your device. SSH passwords and private keys are stored exclusively in the system's encrypted Keychain.</li>
+        <li><strong>Direct Network Connections</strong>: All SSH, Mosh, ping, and TCP ping connections are established directly between your device and the servers you explicitly configure.</li>
+        <li><strong>Local Network Permission</strong>: AmberTerm requests local network access solely to connect to your LAN or VPN (e.g., WireGuard) SSH and Mosh hosts.</li>
+        <li><strong>Contact</strong>: For any privacy questions, please contact <a href="mailto:joesum@me.com">joesum@me.com</a>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>简体中文</h2>
+      <p>
+        AmberTerm 遵循严格的<strong>零数据收集</strong>设计原则。本应用不设任何云端账号服务器，不接入任何第三方统计分析、广告或追踪 SDK。
+      </p>
+      <ul>
+        <li><strong>不收集任何数据</strong>：AmberTerm 不会收集、上传、出售或共享您的任何个人信息、使用行为、终端输出内容或设备标识符。</li>
+        <li><strong>纯本地加密存储</strong>：您的主机配置、文件夹分组与界面偏好仅保存在您的设备本地；所有 SSH 密码与私钥均仅存储于苹果系统级加密钥匙串（Keychain）中。</li>
+        <li><strong>端到端直连</strong>：所有 SSH、Mosh、ping 及 tcping 连接均在您的设备与您指定的目标服务器之间直接建立，不经过任何开发者中转服务器。</li>
+        <li><strong>本地网络权限说明</strong>：应用请求“本地网络”权限仅用于连接您局域网或 VPN（如 WireGuard）内的 SSH/Mosh 服务器。</li>
+        <li><strong>联系方式</strong>：如有任何隐私相关疑问，请联系 <a href="mailto:joesum@me.com">joesum@me.com</a>。</li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 Zhaojun Huang · AmberTerm
+    </footer>
+  </div>
+</body>
+</html>
